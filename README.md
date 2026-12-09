@@ -4,7 +4,7 @@
 
 China's big sights (the Forbidden City, the National Museum, Tiananmen Square, the Terracotta Army, the Panda Base) don't sell out because they are expensive. They sell out because tickets are **released at a fixed minute, tied to one passport, and often sold through apps that assume a Chinese phone number**. This list collects the booking path that works for each place for someone with a foreign passport, plus the traps that catch people.
 
-Maintained by [Xiaocong](https://simplechinatrip.com/about/), a local in Shenzhen who runs [Simple China Trip](https://simplechinatrip.com), a free, independent booking guide in 8 languages. Most facts below were checked on official sites between 5 and 8 October 2026. **Rules change, so always confirm on the official booking page before you pay.**
+Maintained by [Xiaocong](https://simplechinatrip.com/about/), a local in Shenzhen who runs [Simple China Trip](https://simplechinatrip.com), a free, independent booking guide in 12 languages. Most facts below were checked on official sites through December 2026. **Rules change, so always confirm on the official booking page before you pay.**
 
 Not affiliated with any attraction. No ticket sales and no affiliate links in this repo.
 
@@ -26,6 +26,13 @@ Not affiliated with any attraction. No ticket sales and no affiliate links in th
 - [Scams and pitfalls](#scams-and-pitfalls)
 - [Contributing](#contributing)
 - [License](#license)
+
+## Localized 2026 Field Guides & Recent Policy Shifts
+
+- **繁體中文實測手冊（台灣／外國護照）**: [2026 熱門景點免大陸手機號預約避坑（故宮／國博／靈隱寺／拙政園／上博東館／樂山大佛長輩免票）](guides/zh-hant-2026-booking-field-notes.md)
+- **日本語ガイド（日本時間 JST 基準）**: [2026年最新・WeChat／中国携帯番号なしで突破する6大観光地チケット実測メモ](guides/ja-2026-booking-field-notes.md)
+- **Senior Passport Paradox (Leshan Giant Buddha)**: Free 65+ tickets appear in the official mini-program, but the ID dropdown locks strictly to Chinese Resident ID cards — bring the physical passport to the on-site manned window instead ([screenshot breakdown](https://simplechinatrip.com/guides/leshan-giant-buddha-booking-seniors-passport/)).
+- **Shanghai Museum East**: Free and **no reservation required for individual visitors** with a passport — note it closes on **Tuesdays**, not Mondays ([details](https://simplechinatrip.com/shanghai/museum-east/)).
 
 ## The five rules that matter everywhere
 
