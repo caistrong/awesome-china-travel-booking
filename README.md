@@ -191,6 +191,7 @@ Older blogs still recommend Alipay "Tour Pass". That prepaid wallet is no longer
 - City hubs: [Beijing](https://simplechinatrip.com/beijing/) · [Shanghai](https://simplechinatrip.com/shanghai/) · [Xi'an](https://simplechinatrip.com/xian/) · [Chengdu](https://simplechinatrip.com/chengdu/) · [Hangzhou](https://simplechinatrip.com/hangzhou/) · [Zhangjiajie](https://simplechinatrip.com/zhangjiajie/)
 - Other languages: [日本語](https://simplechinatrip.com/ja/) · [한국어](https://simplechinatrip.com/ko/) · [繁體中文](https://simplechinatrip.com/zh-hant/) · [Deutsch](https://simplechinatrip.com/de/) · [Español](https://simplechinatrip.com/es/) · [Français](https://simplechinatrip.com/fr/) · [Русский](https://simplechinatrip.com/ru/)
 - Stuck on a booking screen? Xiaocong answers [free China travel questions on WhatsApp](https://simplechinatrip.com/whatsapp/) (no fee, no booking service).
+- [Guangzhou dining etiquette and Qingping Herbal Market guides](https://travel.guangdonglocal.com/guangzhou/) - Free English visitor guides from a Guangzhou team: what to order and how to order it, Chinese dish names, plus how to visit the Qingping herbal medicine market.
 
 ## Contributing
 
